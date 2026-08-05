@@ -1,0 +1,27 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://${DB_USER}:${DB_PASSWORD}@db:5432/${DB_NAME}
+    depends_on:
+      - db
+    networks:
+      - lab_network
+    
+  db:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_USER={DB_USER}
+      - POSTGRES_PASSWORD={DB_PASSWORD}
+      - POSTGRES_DB={DB_NAME}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    networks:
+      - lab_network
+volumes:
+  db_data:
+
+networks:
+  lab_network:

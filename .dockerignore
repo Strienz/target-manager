@@ -1,0 +1,20 @@
+# Pastas do Git
+.git
+.gitignore
+
+# Ambientes virtuais do python locais
+venv/
+env/
+.venv/
+
+# Arquivo de cache do python
+__pychace__/
+*.pyc
+
+# Arquivos de variáveis de ambiente
+.env
+
+# Arquivos do próprio Docker
+Dockerfile
+docker-compose.yml
+README.md

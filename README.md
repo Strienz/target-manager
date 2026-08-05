@@ -29,5 +29,5 @@ Este laboratório foi construído seguindo diretrizes de segurança e otimizaç�
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/target-manager.git](https://github.com/SEU_USUARIO/target-manager.git)
+   git clone [https://github.com/welerson74/target_manager](https://github.com/welerson74/target_manager)
    cd target-manager
